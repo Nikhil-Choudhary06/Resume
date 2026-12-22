@@ -3,7 +3,7 @@ My Updated Resume
 
 My Name is Nikhil Choudhary 
 
-#Education
+#Education <br>
 I hold a bachelors degree in commerce from Mumbai University.
 I've completed a professional program in Data Analytics - Dvoc Institute.
 
